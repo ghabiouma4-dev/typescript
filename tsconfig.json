@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "target": "ES6",          // نوع الجافاسكريبت الناتج
+    "module": "commonjs",     // نظام الوحدات
+    "rootDir": "src",         // المجلد اللي فيه TypeScript
+    "outDir": "dist",         // المجلد اللي يخرج فيه JS
+    "strict": true            // لفحص الأخطاء بصرامة
+  }
+}
